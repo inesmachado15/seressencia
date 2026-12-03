@@ -1,0 +1,89 @@
+# Painel de edição do site Ser Essência — Pages CMS (https://app.pagescms.org)
+# Só a Carla (convidada por email) e a Inês editam. Cada gravação atualiza o site em 1–2 minutos.
+# As fotografias carregadas no painel ficam na pasta fotos/ do site.
+media:
+  input: fotos
+  output: /fotos
+
+content:
+  - name: dados
+    label: Dados do site
+    type: file
+    path: dados.json
+    fields:
+      - name: aviso
+        label: Aviso no topo do site
+        type: text
+        description: "Ex.: Encerrado para férias de 1 a 15 de agosto. Deixe vazio para não mostrar nenhum aviso."
+      - name: precos
+        label: Preços
+        type: object
+        fields:
+          - name: primeira
+            label: Primeira consulta (€)
+            type: number
+            required: true
+          - name: seguintes
+            label: Consultas seguintes (€)
+            type: number
+            required: true
+          - name: domicilio
+            label: Ao domicílio
+            type: string
+            description: "Ex.: 60 € ou Sob consulta"
+          - name: pagamento
+            label: Formas de pagamento
+            type: string
+            description: "Ex.: numerário, MB WAY e multibanco. Se ficar vazio, não aparece no site."
+      - name: horario
+        label: Horário
+        type: string
+        description: "Ex.: Segunda a sábado, 9h–18h"
+      - name: ers
+        label: Registo na ERS
+        type: object
+        fields:
+          - name: unidade_fixa
+            label: N.º de registo da unidade fixa (gabinete)
+            type: string
+          - name: unidade_movel
+            label: N.º de registo da unidade móvel (domicílios)
+            type: string
+          - name: certidao
+            label: N.º da certidão de registo
+            type: string
+            description: "Atualizar sempre que a certidão for renovada (todos os anos)."
+          - name: certidao_validade
+            label: Certidão válida até
+            type: date
+            options:
+              format: yyyy-MM-dd
+      - name: fotos
+        label: Fotografias
+        type: object
+        description: "Dica: antes de carregar, envie a foto para si própria pelo WhatsApp e use essa versão. Fica mais leve e o site abre mais depressa."
+        fields:
+          - name: topo
+            label: Foto principal (topo do site)
+            type: image
+            description: "De preferência uma foto vertical (ao alto)."
+          - name: terapeuta
+            label: Foto da Carla
+            type: image
+            description: "Vertical, de frente e com luz natural. Se ficar vazio, aparece um espaço reservado."
+          - name: galeria
+            label: Galeria «O espaço»
+            type: object
+            description: "A primeira foto aparece em grande. Pode acrescentar, apagar ou mudar a ordem das fotos."
+            list:
+              min: 1
+              max: 12
+            fields:
+              - name: imagem
+                label: Foto
+                type: image
+                required: true
+              - name: descricao
+                label: Descrição curta
+                type: string
+                description: "Ex.: Sala de tratamento. Ajuda quem usa leitores de ecrã e o Google."

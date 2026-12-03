@@ -124,7 +124,7 @@
         if (bloco) bloco.hidden = false;
       });
 
-      // Fotografias (caminhos relativos ao dados.json, para funcionar também dentro de /modelos/)
+      // Fotografias (caminhos relativos ao dados.json)
       const base = new URL(dadosUrl, location.href);
       const foto = (caminho) => new URL(String(caminho).replace(/^\/+/, ''), base).href;
       document.querySelectorAll('img[data-foto]').forEach((img) => {
