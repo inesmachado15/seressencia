@@ -1,0 +1,42 @@
+{
+  "aviso": "",
+  "precos": {
+    "primeira": 55,
+    "seguintes": 50,
+    "domicilio": "Sob consulta",
+    "pagamento": ""
+  },
+  "horario": "Segunda a sábado, 9h–18h",
+  "ers": {
+    "unidade_fixa": "E173175",
+    "unidade_movel": "E162311",
+    "certidao": "20263700614064355",
+    "certidao_validade": "2027-04-27"
+  },
+  "fotos": {
+    "topo": "fotos/sala-espera.jpg",
+    "terapeuta": "",
+    "galeria": [
+      {
+        "imagem": "fotos/sala-tratamento.jpg",
+        "descricao": "Sala de tratamento"
+      },
+      {
+        "imagem": "fotos/consultorio.jpg",
+        "descricao": "Consultório"
+      },
+      {
+        "imagem": "fotos/rececao.jpg",
+        "descricao": "Receção"
+      },
+      {
+        "imagem": "fotos/sala-espera.jpg",
+        "descricao": "Sala de espera"
+      },
+      {
+        "imagem": "fotos/corredor.jpg",
+        "descricao": "Corredor de acesso às salas"
+      }
+    ]
+  }
+}

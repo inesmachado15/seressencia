@@ -494,3 +494,33 @@ p { margin: 0 0 1em; }
 /* Fundos para alternar secções */
 .bg-cream { background: var(--cream); }
 .bg-paper { background: var(--paper); }
+
+/* ---------- Logótipo (imagem) ---------- */
+img.brand-mark { object-fit: contain; }
+
+/* ---------- Galeria com 5 fotos ---------- */
+.gallery-grid.gallery-5 .photo:nth-child(4) { grid-column: span 1; }
+
+/* ---------- Preços por consulta ---------- */
+.price-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; max-width: 900px; margin: 0 auto; }
+.price-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 26px 22px;
+  text-align: center;
+}
+.price-card small { display: block; font-size: .75rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-dark); }
+.price-card .price-big { display: block; font-family: var(--font-serif); font-size: 2.6rem; font-weight: 600; line-height: 1.1; color: var(--terra); margin: 8px 0 6px; }
+.price-card .price-big.price-ask { font-size: 1.7rem; padding: 7px 0; }
+.price-card p { margin: 0; font-size: .9rem; color: var(--ink-soft); line-height: 1.5; }
+.price-card.featured { background: var(--ink); border-color: var(--ink); }
+.price-card.featured small { color: var(--gold); }
+.price-card.featured .price-big { color: var(--paper); }
+.price-card.featured p { color: #d9cdbf; }
+@media (max-width: 700px) { .price-cards { grid-template-columns: 1fr; max-width: 360px; } }
+
+/* ---------- Aviso no topo (editável no painel) ---------- */
+.aviso-bar { background: var(--terra); color: #fff; font-size: .9rem; text-align: center; padding: 9px 0; }
+.aviso-bar[hidden] { display: none; }
+[data-se-vazio][hidden] { display: none; }

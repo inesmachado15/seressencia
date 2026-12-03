@@ -139,7 +139,7 @@
   .e-split .e-split-img { order: -1; }
   .e-split-text, .e-contact-info { padding: 40px 20px; }
   .e-grid { grid-template-columns: repeat(2, 1fr); }
-  .e-grid .e-card:last-child { grid-column: 1 / -1; }
+  .e-grid .e-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 @media (max-width: 620px) {
   .v-cards, .e-grid { grid-template-columns: 1fr; }

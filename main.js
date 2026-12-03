@@ -101,6 +101,77 @@
     restart();
   });
 
+  // Dados editáveis no painel da Carla (dados.json): preços, horário, ERS e aviso.
+  // Se o ficheiro não carregar (ex.: página aberta com duplo clique), fica o texto que está no HTML.
+  const dadosUrl = (document.querySelector('meta[name="dados"]') || {}).content || 'dados.json';
+  const formatar = (v, f) => {
+    if (f === 'euro' && v !== '' && !isNaN(v)) return Number(v).toLocaleString('pt-PT') + ' €';
+    if (f === 'data' && /^\d{4}-\d{2}-\d{2}/.test(v)) { const [a, m, d] = String(v).slice(0, 10).split('-'); return d + '/' + m + '/' + a; }
+    return String(v);
+  };
+  fetch(dadosUrl, { cache: 'no-cache' })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((dados) => {
+      if (!dados) return;
+      const ler = (caminho) => caminho.split('.').reduce((o, k) => (o == null ? undefined : o[k]), dados);
+      document.querySelectorAll('[data-campo]').forEach((el) => {
+        const v = ler(el.dataset.campo);
+        if (v === undefined || v === null) return;
+        const bloco = el.closest('[data-se-vazio]');
+        if (String(v).trim() === '') { if (bloco) bloco.hidden = true; return; }
+        el.textContent = formatar(v, el.dataset.formato);
+        el.classList.remove('todo');
+        if (bloco) bloco.hidden = false;
+      });
+
+      // Fotografias (caminhos relativos ao dados.json, para funcionar também dentro de /modelos/)
+      const base = new URL(dadosUrl, location.href);
+      const foto = (caminho) => new URL(String(caminho).replace(/^\/+/, ''), base).href;
+      document.querySelectorAll('img[data-foto]').forEach((img) => {
+        const v = ler(img.dataset.foto);
+        if (v) img.src = foto(v);
+      });
+      document.querySelectorAll('[data-foto-caixa]').forEach((caixa) => {
+        const v = ler(caixa.dataset.fotoCaixa);
+        if (!v) return;
+        const img = document.createElement('img');
+        img.src = foto(v);
+        img.alt = caixa.dataset.alt || '';
+        caixa.replaceChildren(img);
+      });
+      document.querySelectorAll('[data-galeria]').forEach((grelha) => {
+        const lista = (ler(grelha.dataset.galeria) || []).filter((f) => f && f.imagem);
+        if (!lista.length) return;
+        grelha.replaceChildren(...lista.map((f) => {
+          const caixa = document.createElement('div');
+          caixa.className = 'photo';
+          const img = document.createElement('img');
+          img.src = foto(f.imagem);
+          img.alt = f.descricao || '';
+          img.loading = 'lazy';
+          caixa.appendChild(img);
+          return caixa;
+        }));
+      });
+      acertarGaleria();
+    })
+    .catch(() => {});
+
+  // Galeria com qualquer número de fotos: a última estica até ao fim da linha, para não ficarem buracos.
+  // (A 1.ª foto ocupa 2×2 células; as outras ocupam 1.)
+  function acertarGaleria() {
+    document.querySelectorAll('.gallery-grid').forEach((g) => {
+      const fotos = g.children;
+      if (!fotos.length) return;
+      [...fotos].forEach((f) => (f.style.gridColumn = ''));
+      const colunas = getComputedStyle(g).gridTemplateColumns.split(' ').length;
+      const resto = (4 + fotos.length - 1) % colunas;
+      if (fotos.length > 1 && resto) fotos[fotos.length - 1].style.gridColumn = 'span ' + (colunas - resto + 1);
+    });
+  }
+  acertarGaleria();
+  window.addEventListener('resize', acertarGaleria, { passive: true });
+
   // Ano atual no rodapé
   document.querySelectorAll('[data-year]').forEach((el) => (el.textContent = new Date().getFullYear()));
 })();
