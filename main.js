@@ -174,6 +174,56 @@
   acertarGaleria();
   window.addEventListener('resize', acertarGaleria, { passive: true });
 
+  // Fotos em grande: clicar numa foto da galeria (ou com data-ampliar) abre-a em ecrã inteiro.
+  const caixaFoto = document.createElement('dialog');
+  caixaFoto.className = 'lightbox';
+  caixaFoto.setAttribute('aria-label', 'Fotografia em grande');
+  caixaFoto.innerHTML =
+    '<figure><img alt=""><figcaption></figcaption></figure>' +
+    '<span class="lb-conta"></span>' +
+    '<button type="button" class="lb-fechar" aria-label="Fechar">×</button>' +
+    '<button type="button" class="lb-ant" aria-label="Foto anterior">‹</button>' +
+    '<button type="button" class="lb-seg" aria-label="Foto seguinte">›</button>';
+  document.body.appendChild(caixaFoto);
+  const lbImg = caixaFoto.querySelector('img');
+  const lbLegenda = caixaFoto.querySelector('figcaption');
+  const lbConta = caixaFoto.querySelector('.lb-conta');
+  let lbLista = [];
+  let lbPos = 0;
+  const lbMostrar = (i) => {
+    lbPos = (i + lbLista.length) % lbLista.length;
+    const f = lbLista[lbPos];
+    lbImg.src = f.currentSrc || f.src;
+    lbImg.alt = f.alt;
+    lbLegenda.textContent = f.alt;
+    lbConta.textContent = lbLista.length > 1 ? lbPos + 1 + ' / ' + lbLista.length : '';
+    caixaFoto.classList.toggle('so-uma', lbLista.length < 2);
+  };
+  document.addEventListener('click', (e) => {
+    const img = e.target.closest('.gallery-grid img, img[data-ampliar]');
+    if (!img || typeof caixaFoto.showModal !== 'function') return;
+    const grupo = img.closest('.gallery-grid');
+    lbLista = grupo ? [...grupo.querySelectorAll('img')] : [img];
+    lbMostrar(lbLista.indexOf(img));
+    caixaFoto.showModal();
+  });
+  caixaFoto.querySelector('.lb-fechar').addEventListener('click', () => caixaFoto.close());
+  caixaFoto.querySelector('.lb-ant').addEventListener('click', () => lbMostrar(lbPos - 1));
+  caixaFoto.querySelector('.lb-seg').addEventListener('click', () => lbMostrar(lbPos + 1));
+  caixaFoto.addEventListener('click', (e) => { if (e.target === caixaFoto) caixaFoto.close(); });
+  caixaFoto.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') lbMostrar(lbPos - 1);
+    if (e.key === 'ArrowRight') lbMostrar(lbPos + 1);
+  });
+  let lbX = null; // deslizar o dedo no telemóvel
+  caixaFoto.addEventListener('touchstart', (e) => { lbX = e.touches[0].clientX; }, { passive: true });
+  caixaFoto.addEventListener('touchend', (e) => {
+    if (lbX === null) return;
+    const dx = e.changedTouches[0].clientX - lbX;
+    if (Math.abs(dx) > 50 && lbLista.length > 1) lbMostrar(lbPos + (dx < 0 ? 1 : -1));
+    lbX = null;
+  });
+
   // Ano atual no rodapé
   document.querySelectorAll('[data-year]').forEach((el) => (el.textContent = new Date().getFullYear()));
 })();
