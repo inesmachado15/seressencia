@@ -1,12 +1,14 @@
 // Ser Essência — interações do site (sem bibliotecas externas)
 (function () {
-  const header = document.querySelector('.site-header');
-  const toggle = document.querySelector('.nav-toggle');
+  const header = document.querySelector('.menu-barra');
+  const toggle = document.querySelector('.menu-botao');
 
-  // Sombra no cabeçalho ao fazer scroll
-  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
-  onScroll();
-  window.addEventListener('scroll', onScroll, { passive: true });
+  // Sombra na barra do menu quando fica presa no topo
+  if (header) {
+    const onScroll = () => header.classList.toggle('scrolled', header.getBoundingClientRect().top <= 0 && window.scrollY > 8);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
 
   // Menu no telemóvel (só existe em algumas páginas)
   if (toggle) {
@@ -15,7 +17,7 @@
       toggle.setAttribute('aria-expanded', String(open));
       toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
     });
-    document.querySelectorAll('.nav-links a').forEach((a) =>
+    document.querySelectorAll('.menu a').forEach((a) =>
       a.addEventListener('click', () => {
         document.body.classList.remove('nav-open');
         toggle.setAttribute('aria-expanded', 'false');

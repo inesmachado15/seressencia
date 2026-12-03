@@ -5,28 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ser Essência | Acupuntura e Medicina Tradicional Chinesa em Mem Martins</title>
   <meta name="description" content="Ser Essência, Medicina Tradicional Chinesa em Mem Martins (Sintra): acupuntura, moxibustão, Gua Sha, auriculoterapia, craniopuntura, massagem, drenagem linfática e fitoterapia. Consultas por marcação, no gabinete ou ao domicílio.">
-  <meta name="robots" content="noindex"><!-- PROTOTIPO: tirar no lançamento -->
+  <meta name="robots" content="noindex"><!-- PROTÓTIPO: tirar no lançamento -->
   <link rel="canonical" href="https://seressencia.pt/">
-  <meta name="theme-color" content="#2b211c">
+  <meta name="theme-color" content="#a8292b">
 
   <!-- Pré-visualização quando o link é partilhado (WhatsApp, Facebook…) -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_PT">
-  <meta property="og:title" content="Ser Essência | Medicina Tradicional Chinesa">
-  <meta property="og:description" content="Acupuntura e terapias de Medicina Tradicional Chinesa em Algueirão-Mem Martins.">
+  <meta property="og:site_name" content="Ser Essência">
+  <meta property="og:title" content="Ser Essência | Acupuntura e Medicina Tradicional Chinesa em Mem Martins">
+  <meta property="og:description" content="Ser Essência, Medicina Tradicional Chinesa em Mem Martins (Sintra): acupuntura, moxibustão, Gua Sha, auriculoterapia, craniopuntura, massagem, drenagem linfática e fitoterapia. Consultas por marcação, no gabinete ou ao domicílio.">
   <meta property="og:url" content="https://seressencia.pt/">
   <meta property="og:image" content="https://seressencia.pt/partilha.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:site_name" content="Ser Essência">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Marcellus&family=Mulish:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-
   <!-- Dados estruturados: ajudam o Google a mostrar morada, telefone e horário -->
   <script type="application/ld+json">
   {
@@ -51,375 +48,185 @@
   }
   </script>
 </head>
-<body id="topo">
+<body>
   <!-- Aviso editável no painel (dados.json → aviso). Escondido quando está vazio. -->
   <div class="aviso-bar" data-se-vazio hidden><div class="container" data-campo="aviso"></div></div>
 
   <!-- ===================== CABEÇALHO ===================== -->
-  <header class="site-header">
-    <nav class="container nav" aria-label="Navegação principal">
-      <a href="#topo" class="brand" aria-label="Ser Essência — início">
-        <img class="brand-mark" src="logo-rosa.png" alt="" width="40" height="39">
-        <span>
-          <span class="brand-name">Ser Essência</span>
-          <span class="brand-sub">Medicina Tradicional Chinesa</span>
-        </span>
-      </a>
+  <div class="barra-topo">
+    <div class="container">
+      <a href="tel:+351914245622">☎ 914 245 622</a>
+      <a href="https://wa.me/351914245622?text=Ol%C3%A1!%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">WhatsApp</a>
+      <span class="so-largo">Rua Teresa Gomes, 22 · Mem Martins</span>
+      <span class="so-largo">Consultas por marcação</span>
+    </div>
+  </div>
 
-      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
-        <span></span><span></span><span></span>
-      </button>
-
-      <ul class="nav-links" id="menu">
-        <li><a href="#mtc">A MTC</a></li>
-        <li><a href="#gabinete">Espaço</a></li>
-        <li><a href="#tratamentos">Tratamentos</a></li>
-        <li><a href="#terapeuta">Terapeuta</a></li>
-        <li><a href="#precos">Preços</a></li>
-        <li><a href="#faq">Perguntas</a></li>
-        <li><a href="#contactos">Contactos</a></li>
-        <li><a class="btn btn-primary" href="https://wa.me/351914245622?text=Ol%C3%A1!%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">Marcar consulta</a></li>
-      </ul>
-    </nav>
+  <header class="marca">
+    <a href="index.html" aria-label="Ser Essência, página inicial">
+      <img src="logo-rosa.png" alt="" width="62" height="60">
+      <span class="nome">Ser Essência</span>
+      <span class="sub">Medicina Tradicional Chinesa</span>
+    </a>
   </header>
 
+  <nav class="menu-barra" aria-label="Navegação principal">
+    <div class="container">
+      <a class="mini-marca" href="index.html" aria-label="Ser Essência, página inicial"><img src="logo-rosa.png" alt="" width="36" height="35"><span>Ser Essência</span></a>
+      <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html" class="ativo" aria-current="page">Início</a></li>
+        <li><a href="tratamentos.html">Tratamentos</a></li>
+        <li><a href="terapeuta.html">A Terapeuta</a></li>
+        <li><a href="espaco.html">O Espaço</a></li>
+        <li><a href="precos.html">Preços</a></li>
+        <li><a href="perguntas.html">Perguntas</a></li>
+        <li><a href="contactos.html">Contactos</a></li>
+      </ul>
+    </div>
+  </nav>
+
   <main>
-    <!-- ===================== HERO ===================== -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="reveal">
-          <span class="eyebrow">Algueirão-Mem Martins · Sintra</span>
-          <h1>Reencontre o equilíbrio do <em>corpo</em> e da <em>mente</em></h1>
-          <p class="lead">Acupuntura e terapias de Medicina Tradicional Chinesa num espaço calmo, com um plano feito para cada pessoa.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="https://wa.me/351914245622?text=Ol%C3%A1!%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.24-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.83 0-1.34.7-2 .95-2.28.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.55.79 1.9.86 2.04.07.14.11.3.02.48-.09.18-.13.29-.27.45-.13.16-.28.35-.4.47-.13.13-.27.28-.12.55.16.27.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.13.43.11.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.61-.14.25.09 1.58.75 1.85.88.27.14.45.2.52.32.07.11.07.66-.17 1.34z"/></svg>
-              Marcar pelo WhatsApp
-            </a>
-            <a class="btn btn-ghost" href="#tratamentos">Ver tratamentos</a>
+    <!-- ===================== ABERTURA ===================== -->
+    <section class="inicio">
+      <svg class="ramo" viewBox="0 0 260 170" aria-hidden="true"><path d="M258 6C210 20 180 40 150 70S95 120 40 150" fill="none" stroke="#6b4b3a" stroke-width="3" stroke-linecap="round"/><path d="M150 70c10-20 30-30 52-32M118 100c-2-18 6-34 20-44M86 126c14-4 30 0 40 10" fill="none" stroke="#6b4b3a" stroke-width="2" stroke-linecap="round"/><g fill="#e8a6b3" fill-opacity=".9"><circle cx="208.7" cy="39.2" r="6.1"/><circle cx="202.9" cy="44.8" r="6.1"/><circle cx="195.9" cy="41.0" r="6.1"/><circle cx="197.3" cy="33.1" r="6.1"/><circle cx="205.2" cy="32.0" r="6.1"/></g><circle cx="202" cy="38" r="3.1" fill="#c94f6d"/><g fill="#e8a6b3" fill-opacity=".9"><circle cx="234.3" cy="19.6" r="5.0"/><circle cx="227.9" cy="21.2" r="5.0"/><circle cx="224.4" cy="15.6" r="5.0"/><circle cx="228.7" cy="10.6" r="5.0"/><circle cx="234.7" cy="13.0" r="5.0"/></g><circle cx="230" cy="16" r="2.5" fill="#c94f6d"/><g fill="#e8a6b3" fill-opacity=".9"><circle cx="162.1" cy="67.8" r="5.5"/><circle cx="155.1" cy="65.8" r="5.5"/><circle cx="154.9" cy="58.5" r="5.5"/><circle cx="161.7" cy="56.0" r="5.5"/><circle cx="166.2" cy="61.8" r="5.5"/></g><circle cx="160" cy="62" r="2.8" fill="#c94f6d"/><g fill="#e8a6b3" fill-opacity=".9"><circle cx="142.1" cy="57.5" r="3.9"/><circle cx="137.8" cy="60.3" r="3.9"/><circle cx="133.8" cy="57.2" r="3.9"/><circle cx="135.6" cy="52.4" r="3.9"/><circle cx="140.7" cy="52.6" r="3.9"/></g><circle cx="138" cy="56" r="2.0" fill="#c94f6d"/><g fill="#e8a6b3" fill-opacity=".9"><circle cx="129.6" cy="140.3" r="5.0"/><circle cx="123.0" cy="140.7" r="5.0"/><circle cx="120.6" cy="134.7" r="5.0"/><circle cx="125.6" cy="130.4" r="5.0"/><circle cx="131.2" cy="133.9" r="5.0"/></g><circle cx="126" cy="136" r="2.5" fill="#c94f6d"/><g fill="#e8a6b3" fill-opacity=".9"><circle cx="110.8" cy="118.0" r="6.1"/><circle cx="106.1" cy="124.5" r="6.1"/><circle cx="98.5" cy="122.0" r="6.1"/><circle cx="98.5" cy="114.0" r="6.1"/><circle cx="106.1" cy="111.5" r="6.1"/></g><circle cx="104" cy="118" r="3.1" fill="#c94f6d"/><g fill="#e8a6b3" fill-opacity=".9"><circle cx="64.3" cy="142.5" r="4.4"/><circle cx="59.0" cy="144.9" r="4.4"/><circle cx="55.1" cy="140.5" r="4.4"/><circle cx="58.0" cy="135.5" r="4.4"/><circle cx="63.7" cy="136.7" r="4.4"/></g><circle cx="60" cy="140" r="2.2" fill="#c94f6d"/><g fill="#e8a6b3" fill-opacity=".9"><circle cx="179.9" cy="47.2" r="3.3"/><circle cx="175.5" cy="46.8" r="3.3"/><circle cx="174.6" cy="42.5" r="3.3"/><circle cx="178.4" cy="40.3" r="3.3"/><circle cx="181.6" cy="43.2" r="3.3"/></g><circle cx="178" cy="44" r="1.7" fill="#c94f6d"/></svg>
+      <div class="container inicio-grelha">
+        <div class="inicio-texto reveal">
+          <span class="selo" aria-hidden="true"><span>健</span><span>康</span></span>
+          <span class="sobretitulo">Medicina Tradicional Chinesa · Mem Martins</span>
+          <h1>Equilíbrio para o <em>corpo</em> e a <em>mente</em></h1>
+          <p class="lead">Acupuntura e terapias de Medicina Tradicional Chinesa num espaço calmo, com um plano feito para cada pessoa. No gabinete ou ao domicílio.</p>
+          <div class="acoes">
+            <a class="btn btn-vermelho" href="https://wa.me/351914245622?text=Ol%C3%A1!%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.24-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.83 0-1.34.7-2 .95-2.28.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.55.79 1.9.86 2.04.07.14.11.3.02.48-.09.18-.13.29-.27.45-.13.16-.28.35-.4.47-.13.13-.27.28-.12.55.16.27.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.13.43.11.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.61-.14.25.09 1.58.75 1.85.88.27.14.45.2.52.32.07.11.07.66-.17 1.34z"/></svg> Marcar consulta</a>
+            <a class="btn btn-linha" href="tratamentos.html">Ver tratamentos</a>
           </div>
-          <div class="hero-facts">
-            <div><strong>12</strong>terapias disponíveis</div>
-            <div><strong>1:1</strong>plano personalizado</div>
-            <div><strong>Gabinete</strong>ou ao domicílio</div>
+          <div class="inicio-factos">
+            <div><strong>12</strong>terapias</div>
+            <div><strong>+30 anos</strong>na área da saúde</div>
+            <div><strong>Gabinete</strong>ou domicílio</div>
           </div>
         </div>
-
-        <div class="hero-visual reveal">
-          <div class="photo"><img data-foto="fotos.topo" src="fotos/sala-espera.jpg" alt="Espaço da Ser Essência"></div>
+        <div class="inicio-foto moldura reveal">
+          <img data-foto="fotos.topo" src="fotos/sala-espera.jpg" alt="Espaço da Ser Essência">
         </div>
       </div>
     </section>
 
     <!-- ===================== A MTC ===================== -->
-    <section class="section about" id="mtc">
-      <div class="container about-grid">
-        <div class="reveal">
-          <span class="eyebrow">O que é a MTC</span>
+    <section class="seccao pergaminho">
+      <div class="container">
+        <div class="cabeca-seccao reveal">
+          <span class="sobretitulo">O que é a MTC</span>
           <h2>Uma medicina com mais de dois mil anos</h2>
-          <p class="lead">A Medicina Tradicional Chinesa olha para a pessoa como um todo e procura perceber de onde vêm as queixas.</p>
-          <p>Segundo a MTC, a saúde depende da circulação harmoniosa da energia vital, o <em>Qi</em>, e do equilíbrio entre <em>Yin</em> e <em>Yang</em>. Quando esse equilíbrio se perde, surgem dores, cansaço, ansiedade ou outras queixas. O objetivo do tratamento é ajudar o organismo a recuperar esse equilíbrio de forma natural.</p>
+          <div class="lotus" aria-hidden="true"><svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"><path d="M17 2c3 3.5 3 9 0 13-3-4-3-9.5 0-13z"/><path d="M17 15c-2-4-6-6-10-6 1 4 4 7 10 6zM17 15c2-4 6-6 10-6-1 4-4 7-10 6z"/><path d="M4 17.5h26"/></svg></div>
+          <p class="lead">A Medicina Tradicional Chinesa olha para a pessoa como um todo e procura perceber de onde vêm as queixas. Segundo a MTC, a saúde depende da circulação harmoniosa da energia vital, o <em>Qi</em>, e do equilíbrio entre <em>Yin</em> e <em>Yang</em>.</p>
         </div>
-        <div class="reveal">
-          <div class="pillars">
-            <div class="pillar"><h3>Holística</h3><p>Avalia o corpo, as emoções e o estilo de vida em conjunto.</p></div>
-            <div class="pillar"><h3>Personalizada</h3><p>Cada plano é ajustado à pessoa e à fase em que está.</p></div>
-            <div class="pillar"><h3>Preventiva</h3><p>Também se faz para manter o bem-estar, sem haver queixas.</p></div>
-            <div class="pillar"><h3>Complementar</h3><p>Pode ser feita em paralelo com o acompanhamento médico.</p></div>
-          </div>
+        <div class="principios reveal">
+          <div class="principio"><span class="num-cn" aria-hidden="true">一</span><h3>Holística</h3><p>Avalia o corpo, as emoções e o estilo de vida em conjunto.</p></div>
+          <div class="principio"><span class="num-cn" aria-hidden="true">二</span><h3>Personalizada</h3><p>Cada plano é ajustado à pessoa e à fase em que está.</p></div>
+          <div class="principio"><span class="num-cn" aria-hidden="true">三</span><h3>Preventiva</h3><p>Também se faz para manter o bem-estar, sem haver queixas.</p></div>
+          <div class="principio"><span class="num-cn" aria-hidden="true">四</span><h3>Complementar</h3><p>Pode ser feita em paralelo com o acompanhamento médico.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- ===================== GALERIA ===================== -->
-    <section class="section bg-paper" id="gabinete">
+    <!-- ===================== TRATAMENTOS EM DESTAQUE ===================== -->
+    <section class="seccao">
       <div class="container">
-        <div class="section-head center reveal">
-          <span class="eyebrow">O espaço</span>
-          <h2>Um lugar para abrandar</h2>
-          <p class="lead">O gabinete fica em Mem Martins, a poucos minutos de Sintra. As consultas são só por marcação.</p>
-        </div>
-        <div class="gallery-grid gallery-5 reveal" data-galeria="fotos.galeria">
-          <div class="photo"><img src="fotos/sala-tratamento.jpg" alt="Sala de tratamento com marquesa" loading="lazy"></div>
-          <div class="photo"><img src="fotos/consultorio.jpg" alt="Consultório" loading="lazy"></div>
-          <div class="photo"><img src="fotos/rececao.jpg" alt="Receção" loading="lazy"></div>
-          <div class="photo"><img src="fotos/sala-espera.jpg" alt="Sala de espera" loading="lazy"></div>
-          <div class="photo"><img src="fotos/corredor.jpg" alt="Corredor de acesso às salas" loading="lazy"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== TRATAMENTOS ===================== -->
-    <section class="section bg-cream" id="tratamentos">
-      <div class="container">
-        <div class="section-head center reveal">
-          <span class="eyebrow">Tratamentos</span>
+        <div class="cabeca-seccao reveal">
+          <span class="sobretitulo">Tratamentos</span>
           <h2>Como podemos ajudar</h2>
-          <p class="lead">Na primeira consulta ajudamos a escolher a combinação certa para si.</p>
+          <div class="lotus" aria-hidden="true"><svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"><path d="M17 2c3 3.5 3 9 0 13-3-4-3-9.5 0-13z"/><path d="M17 15c-2-4-6-6-10-6 1 4 4 7 10 6zM17 15c2-4 6-6 10-6-1 4-4 7-10 6z"/><path d="M4 17.5h26"/></svg></div>
         </div>
-
-        <div class="treatments">
-          <article class="treatment reveal" id="t-mtc">
-            <div class="treatment-top">
-              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5a4.75 4.75 0 0 1 0 9.5 4.75 4.75 0 0 0 0 9.5"/><circle cx="12" cy="7.25" r="1" fill="currentColor"/><circle cx="12" cy="16.75" r="1"/></svg></span>
-              <span class="num">01</span>
-            </div>
-            <h3>Medicina Tradicional Chinesa</h3>
-            <p>Consulta com avaliação completa da sua saúde, observação da língua e do pulso, e um plano de tratamento à sua medida.</p>
-          </article>
-          <article class="treatment reveal" id="t-acupuntura">
-            <div class="treatment-top">
-              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 19 17.5 6.5"/><path d="m16 5 3 3"/><path d="M18.5 3.5 20.5 5.5"/><path d="M3.5 20.5 5 19"/></svg></span>
-              <span class="num">02</span>
-            </div>
-            <h3>Acupuntura</h3>
-            <p>Agulhas muito finas, esterilizadas e de uso único, aplicadas em pontos específicos para devolver o equilíbrio ao organismo.</p>
-          </article>
-          <article class="treatment reveal" id="t-guasha">
-            <div class="treatment-top">
-              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15c0-5 4-9 9-9h3a2 2 0 0 1 2 2v1c0 5.5-4.5 10-10 10H7a2 2 0 0 1-2-2z"/><path d="M9 14c1.5-2.5 3.5-4 6-4.5"/></svg></span>
-              <span class="num">03</span>
-            </div>
-            <h3>Gua Sha</h3>
-            <p>Raspagem suave da pele com um instrumento de bordo liso, que estimula a circulação e ajuda a soltar tensões musculares.</p>
-          </article>
-          <article class="treatment reveal" id="t-moxa">
-            <div class="treatment-top">
-              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a6 6 0 0 0 6-6c0-4-3-6.5-4-10-2 2-3 4-3 6-1-1-1.5-2-1.5-3C7 9.5 6 12 6 15a6 6 0 0 0 6 6z"/><path d="M12 21a2.5 2.5 0 0 0 2.5-2.5c0-1.8-1.5-2.7-2.5-4.5-1 1.8-2.5 2.7-2.5 4.5A2.5 2.5 0 0 0 12 21z"/></svg></span>
-              <span class="num">04</span>
-            </div>
-            <h3>Moxibustão</h3>
-            <p>Aplicação de calor em pontos de acupuntura com artemísia (moxa), usada para aquecer e tonificar o organismo.</p>
-          </article>
-          <article class="treatment reveal" id="t-massagem">
-            <div class="treatment-top">
-              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M11 10V4a1.5 1.5 0 0 1 3 0v6"/><path d="M14 10V5.5a1.5 1.5 0 0 1 3 0V13"/><path d="M17 11a1.5 1.5 0 0 1 3 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-5.6-2.8L4 16a1.6 1.6 0 0 1 2.5-2L8 15.5"/></svg></span>
-              <span class="num">05</span>
-            </div>
-            <h3>Massagem</h3>
-            <p>Massagem terapêutica e de relaxamento, incluindo técnicas chinesas, para aliviar tensões, dores e stress.</p>
-          </article>
-          <article class="treatment reveal" id="t-drenagem">
-            <div class="treatment-top">
-              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 3s6.5 7 6.5 11.5a6.5 6.5 0 0 1-13 0C5.5 10 12 3 12 3z"/><path d="M9 15a3 3 0 0 0 3 3" stroke-linecap="round"/></svg></span>
-              <span class="num">06</span>
-            </div>
-            <h3>Drenagem Linfática</h3>
-            <p>Movimentos suaves e ritmados que estimulam o sistema linfático e aliviam o inchaço e as pernas pesadas.</p>
-          </article>
-          <article class="treatment reveal" id="t-eletro">
-            <div class="treatment-top">
-              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M13 2.5 4.5 13.5H12l-1 8 8.5-11H12z"/></svg></span>
-              <span class="num">07</span>
-            </div>
-            <h3>Eletroestimulação</h3>
-            <p>Corrente elétrica suave aplicada nas agulhas ou na pele, para uma estimulação mais intensa e contínua dos pontos.</p>
-          </article>
-          <article class="treatment reveal" id="t-fitoterapia">
-            <div class="treatment-top">
-              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19c3-4 6-7 10-9"/></svg></span>
-              <span class="num">08</span>
-            </div>
-            <h3>Fitoterapia e Dietética Chinesa</h3>
-            <p>Plantas medicinais e conselhos de alimentação ajustados à sua constituição e à época do ano, segundo a MTC.</p>
-          </article>
-          <article class="treatment reveal" id="t-tung">
-            <div class="treatment-top">
-              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="1.6"/><circle cx="18" cy="6" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="6" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/><path d="M7.4 7.4l3.2 3.2M16.6 7.4l-3.2 3.2M7.4 16.6l3.2-3.2M16.6 16.6l-3.2-3.2"/></svg></span>
-              <span class="num">09</span>
-            </div>
-            <h3>Método de Tung e Tan</h3>
-            <p>Sistemas de acupuntura que usam pontos afastados da zona de dor, sobretudo nas mãos, braços e pernas.</p>
-          </article>
-          <article class="treatment reveal" id="t-yamamoto">
-            <div class="treatment-top">
-              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21v-3H7a1 1 0 0 1-1-1v-3l-1.5-.5L6 11a7 7 0 1 1 9 6.7V21"/><circle cx="11" cy="6" r=".8" fill="currentColor"/><circle cx="14" cy="7" r=".8" fill="currentColor"/><circle cx="16" cy="10" r=".8" fill="currentColor"/></svg></span>
-              <span class="num">10</span>
-            </div>
-            <h3>Craniopuntura de Yamamoto</h3>
-            <p>Acupuntura japonesa em pontos do couro cabeludo que correspondem a diferentes zonas do corpo. Rápida e bem tolerada.</p>
-          </article>
-          <article class="treatment reveal" id="t-cranio">
-            <div class="treatment-top">
-              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21v-3.5a6.5 6.5 0 1 1 8.5-5.3L18 15h-2v3a1 1 0 0 1-1 1h-2v2"/><path d="M9 6.5c1.5 1 3.5 1 5 0M8.5 9.5c2 1.2 5 1.2 7 0"/></svg></span>
-              <span class="num">11</span>
-            </div>
-            <h3>Craniopuntura Chinesa</h3>
-            <p>Acupuntura no couro cabeludo segundo a escola chinesa, em zonas que se relacionam com funções como o movimento e a sensibilidade.</p>
-          </article>
-          <article class="treatment reveal" id="t-auriculo">
-            <div class="treatment-top">
-              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9a5 5 0 0 1 10 0c0 3-2.5 4-3.5 5.5S13 17 13 18.5A2.5 2.5 0 0 1 8.5 20"/><path d="M11 9.5a2 2 0 0 1 4 0c0 1.2-1 1.8-1.5 2.5"/><circle cx="12.5" cy="14.5" r=".7" fill="currentColor"/></svg></span>
-              <span class="num">12</span>
-            </div>
-            <h3>Auriculoterapia</h3>
-            <p>Estimulação de pontos da orelha com agulhas, sementes ou esferas, que segundo a MTC refletem todo o corpo.</p>
-          </article>
+        <div class="destaques reveal">
+          <a class="destaque" href="tratamentos.html#t-mtc"><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5a4.75 4.75 0 0 1 0 9.5 4.75 4.75 0 0 0 0 9.5"/><circle cx="12" cy="7.25" r="1" fill="currentColor"/><circle cx="12" cy="16.75" r="1"/></svg></span><div><h3>Medicina Tradicional Chinesa</h3><p>Avaliação completa e um plano à sua medida.</p></div></a>
+          <a class="destaque" href="tratamentos.html#t-acupuntura"><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 17.5 6.5"/><path d="m16 5 3 3"/><path d="M18.5 3.5 20.5 5.5"/><path d="M3.5 20.5 5 19"/></svg></span><div><h3>Acupuntura</h3><p>Agulhas finas e esterilizadas, de uso único.</p></div></a>
+          <a class="destaque" href="tratamentos.html#t-moxa"><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a6 6 0 0 0 6-6c0-4-3-6.5-4-10-2 2-3 4-3 6-1-1-1.5-2-1.5-3C7 9.5 6 12 6 15a6 6 0 0 0 6 6z"/><path d="M12 21a2.5 2.5 0 0 0 2.5-2.5c0-1.8-1.5-2.7-2.5-4.5-1 1.8-2.5 2.7-2.5 4.5A2.5 2.5 0 0 0 12 21z"/></svg></span><div><h3>Moxibustão</h3><p>Calor de artemísia em pontos de acupuntura.</p></div></a>
+          <a class="destaque" href="tratamentos.html#t-guasha"><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15c0-5 4-9 9-9h3a2 2 0 0 1 2 2v1c0 5.5-4.5 10-10 10H7a2 2 0 0 1-2-2z"/><path d="M9 14c1.5-2.5 3.5-4 6-4.5"/></svg></span><div><h3>Gua Sha</h3><p>Raspagem suave que solta tensões.</p></div></a>
+          <a class="destaque" href="tratamentos.html#t-massagem"><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M11 10V4a1.5 1.5 0 0 1 3 0v6"/><path d="M14 10V5.5a1.5 1.5 0 0 1 3 0V13"/><path d="M17 11a1.5 1.5 0 0 1 3 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-5.6-2.8L4 16a1.6 1.6 0 0 1 2.5-2L8 15.5"/></svg></span><div><h3>Massagem</h3><p>Terapêutica e de relaxamento.</p></div></a>
+          <a class="destaque" href="tratamentos.html#t-auriculo"><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9a5 5 0 0 1 10 0c0 3-2.5 4-3.5 5.5S13 17 13 18.5A2.5 2.5 0 0 1 8.5 20"/><path d="M11 9.5a2 2 0 0 1 4 0c0 1.2-1 1.8-1.5 2.5"/><circle cx="12.5" cy="14.5" r=".7" fill="currentColor"/></svg></span><div><h3>Auriculoterapia</h3><p>Pontos da orelha que refletem todo o corpo.</p></div></a>
         </div>
-
-        <p class="disclaimer">As terapêuticas da Medicina Tradicional Chinesa são complementares e não substituem o diagnóstico nem o acompanhamento médico.</p>
+        <p class="centro" style="margin-top:30px"><a class="ligacao" href="tratamentos.html">Ver os 12 tratamentos →</a></p>
       </div>
     </section>
 
-    <!-- ===================== TERAPEUTA ===================== -->
-    <section class="section bg-paper" id="terapeuta">
-      <div class="container therapist-grid">
-        <div class="photo reveal" data-foto-caixa="fotos.terapeuta" data-alt="Carla Tarelho"><span class="photo-label">Foto do/a terapeuta</span></div>
-        <div class="reveal">
-          <span class="eyebrow">Quem cuida de si</span>
-          <h2>Carla Tarelho</h2>
-          <p class="lead">Terapeuta Ocupacional desde 1994, com cédula profissional em Acupuntura e em Medicina Tradicional Chinesa. Junta mais de 30 anos de experiência na área da saúde a uma abordagem calma e personalizada.</p>
-          <p><span class="todo">Texto pessoal da Carla: percurso e o que a motiva (a escrever na videochamada).</span></p>
-          <ul class="credentials">
-            <li>Cédula profissional de Medicina Tradicional Chinesa n.º C-006984 (2019)</li>
-            <li>Cédula profissional de Acupuntura n.º 0500562 (2017)</li>
-            <li>Terapeuta Ocupacional, cédula profissional n.º C-011358165 (1994)</li>
-            <li>Consultas no gabinete e ao domicílio</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== PREÇOS ===================== -->
-    <!-- Os preços vêm de dados.json (painel da Carla). O texto aqui é só o valor de reserva. -->
-    <section class="section prices bg-cream" id="precos">
+    <!-- ===================== CITAÇÃO ===================== -->
+    <section class="faixa-citacao">
+      <span class="chines-fundo e" aria-hidden="true">和</span>
+      <span class="chines-fundo d" aria-hidden="true">健</span>
       <div class="container">
-        <div class="section-head center reveal">
-          <span class="eyebrow">Preçário</span>
-          <h2>Preços</h2>
-          <p class="lead">Valores por consulta. Na primeira consulta explicamos o plano e o número de sessões previsto.</p>
-        </div>
-
-        <div class="price-cards reveal">
-          <div class="price-card">
-            <small>Primeira consulta</small>
-            <span class="price-big" data-campo="precos.primeira" data-formato="euro">55 €</span>
-            <p>Com avaliação completa segundo a MTC</p>
-          </div>
-          <div class="price-card featured">
-            <small>Consultas seguintes</small>
-            <span class="price-big" data-campo="precos.seguintes" data-formato="euro">50 €</span>
-            <p>Acompanhamento e tratamento</p>
-          </div>
-          <div class="price-card">
-            <small>Ao domicílio</small>
-            <span class="price-big price-ask" data-campo="precos.domicilio">Sob consulta</span>
-            <p>Fale connosco para saber o valor na sua zona</p>
-          </div>
-        </div>
-
-        <p class="disclaimer"><span data-se-vazio>Pagamento: <span class="todo" data-campo="precos.pagamento">numerário, MB WAY e multibanco</span>. </span>Preços em vigor em 2026.</p>
+        <blockquote>“Cuidar da saúde é cuidar da sua essência.”<cite>Ser Essência</cite></blockquote>
       </div>
     </section>
 
-    <!-- ===================== FAQ ===================== -->
-    <section class="section" id="faq">
+    <!-- ===================== PÁGINAS ===================== -->
+    <section class="seccao">
       <div class="container">
-        <div class="section-head center reveal">
-          <span class="eyebrow">Perguntas frequentes</span>
-          <h2>Dúvidas antes da primeira consulta</h2>
-        </div>
-        <div class="faq-list reveal">
-          <details>
-            <summary>A acupuntura dói?</summary>
-            <p>As agulhas são muito mais finas do que as de uma injeção. A maioria das pessoas sente apenas uma ligeira picada ao inserir e, depois, sensações de calor, peso ou formigueiro, que são normais. Muitas pessoas acabam por relaxar ou até adormecer durante a sessão. Se tiver receio, diga-nos: há técnicas sem agulhas, como a massagem, o Gua Sha ou a moxibustão.</p>
-          </details>
-          <details>
-            <summary>As agulhas são seguras?</summary>
-            <p>Sim. Utilizamos apenas agulhas esterilizadas e de uso único, que são abertas à sua frente e descartadas no final da sessão.</p>
-          </details>
-          <details>
-            <summary>Quantas sessões vou precisar?</summary>
-            <p>Depende da queixa e de cada pessoa. Situações recentes costumam responder em poucas sessões, enquanto problemas de longa duração precisam normalmente de um acompanhamento mais prolongado. Na primeira consulta damos-lhe uma estimativa.</p>
-          </details>
-          <details>
-            <summary>Quanto tempo demora uma sessão?</summary>
-            <p>Uma sessão dura, em média, <span class="todo">45 a 60 minutos</span>. A primeira consulta é um pouco mais longa, porque inclui a avaliação completa.</p>
-          </details>
-          <details>
-            <summary>Fazem consultas ao domicílio?</summary>
-            <p>Sim. A Carla também faz consultas ao domicílio, numa unidade móvel registada na Entidade Reguladora da Saúde. Contacte-nos para combinar o dia e saber o valor.</p>
-          </details>
-          <details>
-            <summary>Como me devo preparar?</summary>
-            <p>Venha com roupa confortável e evite vir em jejum ou logo a seguir a uma refeição pesada. Se tiver exames ou relatórios médicos recentes, traga-os consigo.</p>
-          </details>
-          <details>
-            <summary>Posso fazer MTC se já estiver a ser seguido/a por um médico?</summary>
-            <p>Sim. A Medicina Tradicional Chinesa é complementar e não substitui o acompanhamento médico. Informe-nos sempre da medicação que toma e de qualquer condição de saúde, incluindo gravidez.</p>
-          </details>
+        <div class="portas">
+          <a class="porta reveal" href="terapeuta.html">
+            <div class="moldura" data-foto-caixa="fotos.terapeuta" data-alt="Carla Tarelho"><div class="foto-vazia">Foto da Carla</div></div>
+            <div class="corpo"><h3>A Terapeuta</h3><p>Carla Tarelho, mais de 30 anos na área da saúde.</p><span class="ligacao">Conhecer →</span></div>
+          </a>
+          <a class="porta reveal" href="espaco.html">
+            <div class="moldura"><img src="fotos/sala-tratamento.jpg" alt="Sala de tratamento" loading="lazy"></div>
+            <div class="corpo"><h3>O Espaço</h3><p>Um gabinete calmo em Mem Martins.</p><span class="ligacao">Ver fotografias →</span></div>
+          </a>
+          <a class="porta reveal" href="precos.html">
+            <div class="moldura"><img src="fotos/consultorio.jpg" alt="Consultório" loading="lazy"></div>
+            <div class="corpo"><h3>Preços</h3><p>Consultas a partir de <span data-campo="precos.seguintes" data-formato="euro">50 €</span>.</p><span class="ligacao">Ver preços →</span></div>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ===================== CONTACTOS ===================== -->
-    <section class="section contact" id="contactos">
-      <div class="container contact-grid">
-        <div class="reveal">
-          <span class="eyebrow">Contactos</span>
+    <!-- ===================== MARCAR ===================== -->
+    <section class="faixa-contacto">
+      <div class="container">
+        <div>
           <h2>Marque a sua consulta</h2>
-          <p class="lead">Consultas por marcação, no gabinete ou ao domicílio. A forma mais rápida de marcar é por WhatsApp.</p>
-          <ul class="contact-list">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-              <div><small>Morada</small>Rua Teresa Gomes, 22, Loja A<br>2725-177 Mem Martins</div>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
-              <div><small>Telefone / WhatsApp</small><a href="tel:+351914245622">+351 914 245 622</a><br><span style="font-size:.8rem;color:#b9ab9c">Chamada para a rede móvel nacional</span></div>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 7 8.5-7"/></svg>
-              <div><small>Email</small><a href="mailto:seressencia.mtc@gmail.com">seressencia.mtc@gmail.com</a></div>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-              <div><small>Horário</small><span data-campo="horario">Segunda a sábado, 9h–18h</span><br><span style="font-size:.8rem;color:#b9ab9c">Só por marcação: como também há consultas ao domicílio, marque sempre antes de vir.</span></div>
-            </li>
-          </ul>
-          <div class="hero-actions">
-            <a class="btn btn-whatsapp" href="https://wa.me/351914245622?text=Ol%C3%A1!%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.24-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.83 0-1.34.7-2 .95-2.28.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.55.79 1.9.86 2.04.07.14.11.3.02.48-.09.18-.13.29-.27.45-.13.16-.28.35-.4.47-.13.13-.27.28-.12.55.16.27.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.13.43.11.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.61-.14.25.09 1.58.75 1.85.88.27.14.45.2.52.32.07.11.07.66-.17 1.34z"/></svg>
-              Enviar mensagem
-            </a>
-            <a class="btn btn-ghost" href="tel:+351914245622">Ligar</a>
-          </div>
+          <p><span data-campo="horario">Segunda a sábado, 9h–18h</span> · só por marcação</p>
         </div>
-
-        <!-- O mapa só carrega quando a pessoa clica: assim o site não usa cookies
-             do Google e não precisa de aviso de cookies. -->
-        <div class="map reveal" id="mapa">
-          <div>
-            <p>O mapa é fornecido pelo Google Maps e só é carregado quando clicar no botão.</p>
-            <button class="btn btn-ghost" type="button" data-load-map>Mostrar mapa</button>
-            <p style="margin-top:14px"><a href="https://www.google.com/maps/search/?api=1&query=Rua+Teresa+Gomes+22,+2725-177+Mem+Martins" target="_blank" rel="noopener" style="color:#b08d57">Abrir no Google Maps ↗</a></p>
-          </div>
+        <div class="acoes">
+          <a class="btn btn-vermelho" href="https://wa.me/351914245622?text=Ol%C3%A1!%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.24-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.83 0-1.34.7-2 .95-2.28.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.55.79 1.9.86 2.04.07.14.11.3.02.48-.09.18-.13.29-.27.45-.13.16-.28.35-.4.47-.13.13-.27.28-.12.55.16.27.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.13.43.11.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.61-.14.25.09 1.58.75 1.85.88.27.14.45.2.52.32.07.11.07.66-.17 1.34z"/></svg> WhatsApp</a>
+          <a class="btn btn-linha" href="tel:+351914245622">Ligar</a>
         </div>
       </div>
     </section>
   </main>
 
   <!-- ===================== RODAPÉ ===================== -->
-  <footer class="site-footer">
+  <footer class="rodape">
+    <div class="greca" aria-hidden="true"></div>
     <div class="container">
-      <div class="footer-grid">
+      <div class="rodape-grelha">
         <div>
-          <span class="brand-name">Ser Essência</span>
-          <p style="margin-top:8px">Medicina Tradicional Chinesa<br>Rua Teresa Gomes, 22, Loja A<br>2725-177 Mem Martins</p>
+          <span class="nome">Ser Essência</span>
+          <p style="margin-top:10px">Medicina Tradicional Chinesa<br>Rua Teresa Gomes, 22, Loja A<br>2725-177 Mem Martins</p>
         </div>
-        <ul class="footer-links">
-          <li><a href="#tratamentos">Tratamentos</a></li>
-          <li><a href="#precos">Preços</a></li>
-          <li><a href="#faq">Perguntas frequentes</a></li>
-          <li><a href="#contactos">Contactos</a></li>
-          <li><a href="politica-privacidade.html">Política de privacidade</a></li>
-        </ul>
-        <ul class="footer-links">
-          <li><a href="https://www.livroreclamacoes.pt/Inicio/" target="_blank" rel="noopener">Livro de Reclamações Eletrónico ↗</a></li>
-          <li><a href="https://www.cniacc.pt/" target="_blank" rel="noopener">Resolução alternativa de litígios ↗</a></li>
-        </ul>
+        <div>
+          <h4>Páginas</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="tratamentos.html">Tratamentos</a></li>
+            <li><a href="terapeuta.html">A Terapeuta</a></li>
+            <li><a href="espaco.html">O Espaço</a></li>
+            <li><a href="precos.html">Preços</a></li>
+            <li><a href="perguntas.html">Perguntas</a></li>
+            <li><a href="contactos.html">Contactos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contactos</h4>
+          <ul>
+            <li><a href="tel:+351914245622">+351 914 245 622</a></li>
+            <li><a href="mailto:seressencia.mtc@gmail.com">seressencia.mtc@gmail.com</a></li>
+            <li><a href="politica-privacidade.html">Política de privacidade</a></li>
+            <li><a href="https://www.livroreclamacoes.pt/Inicio/" target="_blank" rel="noopener">Livro de Reclamações Eletrónico ↗</a></li>
+            <li><a href="https://www.cniacc.pt/" target="_blank" rel="noopener">Resolução alternativa de litígios ↗</a></li>
+          </ul>
+        </div>
       </div>
-      <div class="footer-legal">
+      <div class="rodape-legal">
         <p>As terapêuticas não convencionais não substituem o diagnóstico nem o tratamento médico. Carla Tarelho: cédula profissional de Medicina Tradicional Chinesa n.º C-006984 e de Acupuntura n.º 0500562.</p>
         <p>Estabelecimento registado na Entidade Reguladora da Saúde (ERS) com o n.º <span data-campo="ers.unidade_fixa">E173175</span> (unidade fixa) e o n.º <span data-campo="ers.unidade_movel">E162311</span> (unidade móvel). Certidão de registo n.º <span data-campo="ers.certidao">20263700614064355</span>, válida até <span data-campo="ers.certidao_validade" data-formato="data">27/04/2027</span>.</p>
         <p>Em caso de litígio, o consumidor pode recorrer ao CNIACC, o Centro Nacional de Informação e Arbitragem de Conflitos de Consumo (www.cniacc.pt).</p>
@@ -429,9 +236,7 @@
   </footer>
 
   <!-- Botão de WhatsApp sempre visível -->
-  <a class="wa-float" href="https://wa.me/351914245622?text=Ol%C3%A1!%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener" aria-label="Falar connosco no WhatsApp">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.24-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.83 0-1.34.7-2 .95-2.28.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.55.79 1.9.86 2.04.07.14.11.3.02.48-.09.18-.13.29-.27.45-.13.16-.28.35-.4.47-.13.13-.27.28-.12.55.16.27.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.13.43.11.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.61-.14.25.09 1.58.75 1.85.88.27.14.45.2.52.32.07.11.07.66-.17 1.34z"/></svg>
-  </a>
+  <a class="wa-float" href="https://wa.me/351914245622?text=Ol%C3%A1!%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener" aria-label="Falar connosco no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.24-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.83 0-1.34.7-2 .95-2.28.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.55.79 1.9.86 2.04.07.14.11.3.02.48-.09.18-.13.29-.27.45-.13.16-.28.35-.4.47-.13.13-.27.28-.12.55.16.27.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.13.43.11.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.61-.14.25.09 1.58.75 1.85.88.27.14.45.2.52.32.07.11.07.66-.17 1.34z"/></svg></a>
 
   <script src="main.js" defer></script>
 </body>
