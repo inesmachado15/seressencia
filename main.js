@@ -118,9 +118,12 @@
       const ler = (caminho) => caminho.split('.').reduce((o, k) => (o == null ? undefined : o[k]), dados);
       document.querySelectorAll('[data-campo]').forEach((el) => {
         const v = ler(el.dataset.campo);
-        if (v === undefined || v === null) return;
         const bloco = el.closest('[data-se-vazio]');
-        if (String(v).trim() === '') { if (bloco) bloco.hidden = true; return; }
+        // O painel apaga do ficheiro os campos que ficam vazios: em falta = vazio.
+        if (v === undefined || v === null || String(v).trim() === '') {
+          if (bloco) bloco.hidden = true;
+          return;
+        }
         el.textContent = formatar(v, el.dataset.formato);
         el.classList.remove('todo');
         if (bloco) bloco.hidden = false;
