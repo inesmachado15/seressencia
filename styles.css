@@ -42,8 +42,8 @@ img { max-width: 100%; display: block; }
 a { color: inherit; }
 h1, h2, h3 { font-family: var(--titulo); font-weight: 400; line-height: 1.2; margin: 0 0 .5em; color: var(--tinta); }
 h1 { font-size: clamp(1.9rem, 3.8vw, 2.6rem); }
-h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); }
-h3 { font-size: 1.3rem; }
+h2 { font-size: clamp(1.5rem, 2.8vw, 2rem); }
+h3 { font-size: 1.2rem; }
 p { margin: 0 0 1em; }
 .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 20px; }
 .estreito { max-width: 760px; }
@@ -134,16 +134,16 @@ p { margin: 0 0 1em; }
 .ligacao:hover { text-decoration: underline; }
 
 /* ---------- Cabeçalho ---------- */
-.barra-topo { background: var(--vermelho); color: #fbe9d4; font-size: .76rem; letter-spacing: .04em; }
-.barra-topo .container { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; padding-top: 5px; padding-bottom: 5px; }
+.barra-topo { background: var(--vermelho); color: #fbe9d4; font-size: .72rem; letter-spacing: .04em; }
+.barra-topo .container { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; padding-top: 4px; padding-bottom: 4px; }
 .barra-topo a { text-decoration: none; }
 .barra-topo a:hover { text-decoration: underline; }
 
-.marca { text-align: center; padding: 12px 0 6px; }
+.marca { text-align: center; padding: 8px 0 4px; }
 .marca a { display: inline-flex; flex-direction: column; align-items: center; text-decoration: none; }
-.marca img { width: 42px; height: auto; }
-.marca .nome { font-family: var(--assinatura); font-size: 2rem; line-height: 1; margin-top: 0; color: var(--tinta); }
-.marca .sub { font-family: var(--titulo); font-size: .7rem; letter-spacing: .26em; text-transform: uppercase; color: var(--verde); margin-top: 3px; }
+.marca img { width: 32px; height: auto; }
+.marca .nome { font-family: var(--assinatura); font-size: 1.65rem; line-height: 1; margin-top: 0; color: var(--tinta); }
+.marca .sub { font-family: var(--titulo); font-size: .6rem; letter-spacing: .26em; text-transform: uppercase; color: var(--verde); margin-top: 3px; }
 
 .menu-barra {
   position: sticky; top: 0; z-index: 50;
@@ -152,12 +152,12 @@ p { margin: 0 0 1em; }
   border-top: 1px solid var(--linha); border-bottom: 1px solid var(--linha);
 }
 .menu-barra.scrolled { box-shadow: 0 8px 22px -18px rgba(43, 30, 24, .5); }
-.menu-barra .container { display: flex; align-items: center; justify-content: center; min-height: 44px; position: relative; }
+.menu-barra .container { display: flex; align-items: center; justify-content: center; min-height: 40px; position: relative; }
 .menu-barra .mini-marca { display: none; }
 .menu { display: flex; align-items: center; gap: 4px; list-style: none; margin: 0; padding: 0; }
 .menu li + li::before { content: "◆"; font-size: .45rem; color: var(--dourado); margin: 0 10px; vertical-align: middle; }
 .menu a {
-  font-family: var(--titulo); font-size: .94rem; letter-spacing: .04em;
+  font-family: var(--titulo); font-size: .9rem; letter-spacing: .04em;
   text-decoration: none; color: var(--tinta-suave);
   padding: 4px 2px; border-bottom: 1px solid transparent;
 }
@@ -174,17 +174,20 @@ p { margin: 0 0 1em; }
 .aviso-bar[hidden], [data-se-vazio][hidden] { display: none; }
 
 /* ---------- Secções ---------- */
-.seccao { padding: 76px 0; position: relative; }
+.seccao { padding: 54px 0; position: relative; }
 .seccao.pergaminho { background: var(--pergaminho); }
-.cabeca-seccao { max-width: 640px; margin: 0 auto 40px; text-align: center; }
+.cabeca-seccao { max-width: 640px; margin: 0 auto 28px; text-align: center; }
 
 /* Topo das páginas interiores */
-.topo-pagina { position: relative; overflow: hidden; background: var(--pergaminho); text-align: center; padding: 34px 0 30px; }
+.topo-pagina { position: relative; overflow: hidden; background: var(--pergaminho); text-align: center; padding: 22px 0 20px; }
+.topo-pagina h1 { font-size: clamp(1.6rem, 3vw, 2.1rem); }
+.topo-pagina .lotus { margin: 0 auto 10px; }
+.topo-pagina .lead { font-size: .98rem; }
 .topo-pagina h1 { margin-bottom: .3em; }
 .topo-pagina .lead { max-width: 620px; margin: 0 auto; }
-.migalhas { font-size: .8rem; letter-spacing: .08em; color: var(--tinta-suave); margin-bottom: 14px; }
+.migalhas { font-size: .76rem; letter-spacing: .08em; color: var(--tinta-suave); margin-bottom: 6px; }
 .migalhas a { color: var(--vermelho); text-decoration: none; }
-.topo-pagina .ramo { right: -30px; top: -10px; width: 190px; opacity: .55; }
+.topo-pagina .ramo { right: -30px; top: -10px; width: 160px; opacity: .55; }
 
 /* ---------- Início ---------- */
 .inicio { position: relative; overflow: hidden; padding: 38px 0 60px; }
@@ -226,7 +229,7 @@ p { margin: 0 0 1em; }
 .icone svg { width: 22px; height: 22px; }
 
 /* Faixa vermelha com citação */
-.faixa-citacao { background: var(--vermelho); color: #fff5e6; text-align: center; padding: 58px 0; position: relative; overflow: hidden; }
+.faixa-citacao { background: var(--vermelho); color: #fff5e6; text-align: center; padding: 42px 0; position: relative; overflow: hidden; }
 .faixa-citacao blockquote { margin: 0 auto; max-width: 720px; font-family: var(--titulo); font-size: clamp(1.4rem, 2.8vw, 2rem); line-height: 1.4; }
 .faixa-citacao cite { display: block; margin-top: 14px; font-family: var(--texto); font-style: normal; font-size: .78rem; letter-spacing: .22em; text-transform: uppercase; color: var(--dourado-claro); }
 .faixa-citacao .chines-fundo { position: absolute; font-family: var(--chines); font-size: 13rem; line-height: 1; color: rgba(255, 245, 230, .06); top: 50%; transform: translateY(-50%); pointer-events: none; }
@@ -250,23 +253,23 @@ p { margin: 0 0 1em; }
 }
 
 /* Faixa de contacto */
-.faixa-contacto { background: var(--pergaminho); padding: 44px 0; }
+.faixa-contacto { background: var(--pergaminho); padding: 32px 0; position: relative; overflow: hidden; }
 .faixa-contacto .container { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
 .faixa-contacto h2 { margin: 0; font-size: clamp(1.4rem, 2.6vw, 1.9rem); }
 .faixa-contacto p { margin: 4px 0 0; color: var(--tinta-suave); }
 
 /* ---------- Tratamentos ---------- */
 .lista-tratamentos { display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; }
-.tratamento { display: flex; gap: 20px; padding: 26px 0; border-bottom: 1px solid var(--linha); scroll-margin-top: 80px; }
-.tratamento .icone { width: 54px; height: 54px; }
+.tratamento { display: flex; gap: 18px; padding: 18px 0; border-bottom: 1px solid var(--linha); scroll-margin-top: 80px; }
+.tratamento .icone { width: 46px; height: 46px; }
 .tratamento .icone svg { width: 25px; height: 25px; }
 .tratamento .num { font-family: var(--titulo); color: var(--dourado); font-size: .9rem; letter-spacing: .1em; }
-.tratamento h2 { font-size: 1.4rem; margin: 2px 0 6px; }
+.tratamento h2 { font-size: 1.25rem; margin: 2px 0 4px; }
 .tratamento p { color: var(--tinta-suave); font-size: .96rem; margin: 0; }
 .aviso-saude { margin: 40px auto 0; max-width: 700px; text-align: center; font-size: .88rem; color: var(--tinta-suave); }
 
 /* ---------- Terapeuta ---------- */
-.terapeuta-grelha { display: grid; grid-template-columns: 340px 1fr; gap: 60px; align-items: start; }
+.terapeuta-grelha { display: grid; grid-template-columns: 290px 1fr; gap: 48px; align-items: start; }
 .terapeuta-foto img, .terapeuta-foto .photo-label { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .terapeuta-foto .photo-label { display: flex; align-items: center; justify-content: center; background: repeating-linear-gradient(45deg, var(--pergaminho) 0 12px, #efdcb6 12px 13px); color: var(--tinta-suave); font-size: .85rem; }
 .terapeuta-texto .nome-assinatura { font-family: var(--assinatura); font-size: 3rem; line-height: 1; color: var(--vermelho); margin-bottom: 14px; }
@@ -291,9 +294,9 @@ p { margin: 0 0 1em; }
 /* ---------- Preços ---------- */
 .precos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; max-width: 940px; margin: 0 auto; }
 .preco { background: var(--creme); text-align: center; }
-.preco .moldura { padding: 34px 22px 30px; }
+.preco .moldura { padding: 26px 20px 24px; }
 .preco small { display: block; font-size: .74rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--verde); }
-.preco .valor { display: block; font-family: var(--titulo); font-size: 3rem; line-height: 1.1; color: var(--vermelho); margin: 12px 0 8px; }
+.preco .valor { display: block; font-family: var(--titulo); font-size: 2.5rem; line-height: 1.1; color: var(--vermelho); margin: 12px 0 8px; }
 .preco .valor.texto { font-size: 1.8rem; padding: 10px 0; }
 .preco p { margin: 0; font-size: .92rem; color: var(--tinta-suave); }
 .preco.destaque-preco { background: var(--vermelho); }
@@ -306,8 +309,8 @@ p { margin: 0 0 1em; }
 .perguntas details:first-child { border-top: 1px solid var(--linha); }
 .perguntas summary {
   list-style: none; cursor: pointer; position: relative;
-  padding: 22px 44px 22px 0;
-  font-family: var(--titulo); font-size: 1.22rem;
+  padding: 16px 44px 16px 0;
+  font-family: var(--titulo); font-size: 1.1rem;
 }
 .perguntas summary::-webkit-details-marker { display: none; }
 .perguntas summary::after { content: "+"; position: absolute; right: 6px; top: 50%; transform: translateY(-50%); font-family: var(--texto); font-size: 1.6rem; color: var(--vermelho); transition: transform .3s; }
@@ -317,14 +320,14 @@ p { margin: 0 0 1em; }
 /* ---------- Contactos ---------- */
 .contactos-grelha { display: grid; grid-template-columns: 1fr 1.1fr; gap: 54px; align-items: start; }
 .lista-contactos { list-style: none; padding: 0; margin: 0 0 30px; }
-.lista-contactos li { display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--linha); }
+.lista-contactos li { display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--linha); }
 .lista-contactos li:first-child { border-top: 1px solid var(--linha); }
 .lista-contactos svg { width: 22px; height: 22px; color: var(--vermelho); flex: none; margin-top: 3px; }
 .lista-contactos small { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--verde); }
 .lista-contactos a { text-decoration: none; }
 .lista-contactos a:hover { color: var(--vermelho); }
 .lista-contactos .nota { display: block; font-size: .84rem; color: var(--tinta-suave); }
-.map { position: relative; min-height: 380px; background: var(--pergaminho); display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; }
+.map { position: relative; min-height: 320px; background: var(--pergaminho); display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; }
 .map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .map p { color: var(--tinta-suave); font-size: .9rem; max-width: 300px; margin: 0 auto 18px; }
 
@@ -378,7 +381,7 @@ p { margin: 0 0 1em; }
 
 @media (max-width: 860px) {
   body { font-size: 16px; }
-  .seccao { padding: 56px 0; }
+  .seccao { padding: 42px 0; }
   .marca { display: none; }
   .barra-topo .so-largo { display: none; }
   .menu-barra .container { justify-content: space-between; min-height: 62px; }
@@ -451,3 +454,67 @@ p { margin: 0 0 1em; }
   .lightbox img { max-height: 72vh; }
   .lb-ant, .lb-seg { top: auto; bottom: 22px; transform: none; }
 }
+
+/* ---------- O que é a MTC: texto + pintura ---------- */
+.mtc-grelha { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; margin-bottom: 44px; }
+.mtc-imagem { margin: 0; max-width: 310px; width: 100%; justify-self: end; }
+.mtc-imagem img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.mtc-imagem figcaption { margin-top: 10px; text-align: center; font-size: .78rem; font-style: italic; color: var(--tinta-suave); letter-spacing: .02em; }
+@media (max-width: 860px) {
+  .mtc-grelha { grid-template-columns: 1fr; gap: 32px; margin-bottom: 40px; }
+  .mtc-imagem { justify-self: center; max-width: 300px; }
+}
+
+
+/* ---------- Decoração: pagode, caracteres chineses e pétalas ---------- */
+/* Pagode com montanhas e água (inspirado na paisagem do cartão) */
+.topo-pagina::before, .faixa-contacto::before {
+  content: ""; position: absolute; pointer-events: none;
+  background: url("pagode.svg") no-repeat left bottom / contain;
+}
+.topo-pagina::before { left: 1.5%; bottom: 4px; width: 160px; height: 85px; opacity: .5; }
+.faixa-contacto::before { right: 3%; bottom: 4px; width: 200px; height: 106px; opacity: .45; }
+.faixa-contacto .container { position: relative; z-index: 1; }
+
+/* Caracteres chineses em marca de água: 氣 (energia vital) e 和 (harmonia) */
+.seccao.pergaminho::after, .perguntas-fundo::after {
+  content: "氣"; position: absolute; right: 3%; bottom: -30px; pointer-events: none;
+  font-family: var(--chines); font-size: 15rem; line-height: 1; color: var(--vermelho); opacity: .05;
+}
+.seccao.pergaminho { overflow: hidden; }
+.precos-fundo { position: relative; overflow: hidden; }
+.precos-fundo::before {
+  content: "和"; position: absolute; left: 2%; top: 10px; pointer-events: none;
+  font-family: var(--chines); font-size: 13rem; line-height: 1; color: var(--vermelho); opacity: .05;
+}
+
+/* Ramo de cerejeira a balançar e pétalas a cair */
+.ramo { transform-origin: 100% 0; animation: balancar 7s ease-in-out infinite alternate; }
+@keyframes balancar { from { transform: rotate(-2deg); } to { transform: rotate(1.5deg); } }
+.petalas { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.petalas i {
+  position: absolute; top: -12px; width: 9px; height: 7px;
+  background: #eaa6b4; border-radius: 70% 0 70% 0; opacity: 0;
+  animation: cair 12s linear infinite;
+}
+.petalas i:nth-child(1) { right: 6%;  animation-delay: 0s;   animation-duration: 11s; }
+.petalas i:nth-child(2) { right: 11%; animation-delay: 3s;   animation-duration: 13s; }
+.petalas i:nth-child(3) { right: 16%; animation-delay: 6s;   animation-duration: 10s; width: 7px; height: 6px; }
+.petalas i:nth-child(4) { right: 4%;  animation-delay: 8s;   animation-duration: 14s; }
+.petalas i:nth-child(5) { right: 21%; animation-delay: 1.5s; animation-duration: 12s; width: 6px; height: 5px; }
+@keyframes cair {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+  8%   { opacity: .9; }
+  85%  { opacity: .7; }
+  100% { transform: translate(-180px, 340px) rotate(340deg); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ramo { animation: none; }
+  .petalas { display: none; }
+}
+@media (max-width: 860px) {
+  .topo-pagina::before { width: 150px; height: 80px; opacity: .35; }
+  .faixa-contacto::before { display: none; }
+  .seccao.pergaminho::after, .precos-fundo::before { font-size: 9rem; }
+}
+.topo-pagina .container { position: relative; z-index: 1; }
