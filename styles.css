@@ -518,3 +518,22 @@ p { margin: 0 0 1em; }
   .seccao.pergaminho::after, .precos-fundo::before { font-size: 9rem; }
 }
 .topo-pagina .container { position: relative; z-index: 1; }
+
+/* Bambu (como no cartão) na secção dos tratamentos em destaque */
+.com-bambu { overflow: hidden; }
+.com-bambu > .container { position: relative; z-index: 1; }
+.bambu { position: absolute; left: -38px; bottom: -10px; width: 100px; opacity: .45; pointer-events: none;
+  transform-origin: 30% 100%; animation: bambu 9s ease-in-out infinite alternate; }
+@keyframes bambu { from { transform: rotate(-1deg); } to { transform: rotate(1.2deg); } }
+.com-bambu .petalas i { right: auto; }
+.com-bambu .petalas i:nth-child(1) { left: 4%; } .com-bambu .petalas i:nth-child(2) { left: 9%; }
+.com-bambu .petalas i:nth-child(3) { left: 14%; } .com-bambu .petalas i:nth-child(4) { left: 2%; }
+.com-bambu .petalas i:nth-child(5) { left: 19%; }
+.com-bambu::after { content: "健"; position: absolute; right: 2%; top: 20px; pointer-events: none;
+  font-family: var(--chines); font-size: 12rem; line-height: 1; color: var(--vermelho); opacity: .045; }
+@media (prefers-reduced-motion: reduce) { .bambu { animation: none; } }
+@media (max-width: 860px) { .bambu { width: 70px; opacity: .35; } .com-bambu::after { font-size: 8rem; } }
+
+/* Texto do topo das páginas numa só linha (no computador) */
+.topo-pagina .lead { max-width: none; white-space: nowrap; }
+@media (max-width: 860px) { .topo-pagina .lead { white-space: normal; } }
