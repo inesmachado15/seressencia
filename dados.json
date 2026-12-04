@@ -1,10 +1,9 @@
 {
-  "aviso": "",
+  "aviso": "teste",
   "precos": {
     "primeira": 55,
     "seguintes": 50,
-    "domicilio": "Sob consulta",
-    "pagamento": ""
+    "domicilio": "Sob consulta"
   },
   "horario": "Segunda a sábado, 9h–18h",
   "ers": {
@@ -14,27 +13,26 @@
     "certidao_validade": "2027-04-27"
   },
   "fotos": {
-    "topo": "fotos/sala-espera.jpg",
-    "terapeuta": "",
+    "topo": "/fotos/sala-espera.jpg",
     "galeria": [
       {
-        "imagem": "fotos/sala-tratamento.jpg",
+        "imagem": "/fotos/sala-tratamento.jpg",
         "descricao": "Sala de tratamento"
       },
       {
-        "imagem": "fotos/consultorio.jpg",
+        "imagem": "/fotos/consultorio.jpg",
         "descricao": "Consultório"
       },
       {
-        "imagem": "fotos/rececao.jpg",
+        "imagem": "/fotos/rececao.jpg",
         "descricao": "Receção"
       },
       {
-        "imagem": "fotos/sala-espera.jpg",
+        "imagem": "/fotos/sala-espera.jpg",
         "descricao": "Sala de espera"
       },
       {
-        "imagem": "fotos/corredor.jpg",
+        "imagem": "/fotos/corredor.jpg",
         "descricao": "Corredor de acesso às salas"
       }
     ]
