@@ -71,6 +71,10 @@ content:
             label: Foto da Carla
             type: image
             description: "Vertical, de frente e com luz natural. Se ficar vazio, aparece um espaço reservado."
+          - name: mariana
+            label: Foto da Mariana
+            type: image
+            description: "Vertical, de frente e com luz natural. Se ficar vazio, aparece um espaço reservado."
           - name: galeria
             label: Galeria «O espaço»
             type: object

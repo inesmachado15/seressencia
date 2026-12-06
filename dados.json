@@ -4,7 +4,7 @@
     "seguintes": 50,
     "domicilio": "Sob consulta"
   },
-  "horario": "Segunda a sábado, 9h–18h",
+  "horario": "Segunda a sexta, 9h–18h · Sábado, 9h–16h",
   "ers": {
     "unidade_fixa": "E173175",
     "unidade_movel": "E162311",
@@ -15,8 +15,20 @@
     "topo": "/fotos/sala-espera.jpg",
     "galeria": [
       {
+        "imagem": "/fotos/sala-espera.jpg",
+        "descricao": "Sala de espera"
+      },
+      {
+        "imagem": "/fotos/placa-entrada.jpg",
+        "descricao": "Entrada da Ser Essência"
+      },
+      {
         "imagem": "/fotos/sala-tratamento.jpg",
         "descricao": "Sala de tratamento"
+      },
+      {
+        "imagem": "/fotos/lamparinas.jpg",
+        "descricao": "Pormenor da sala de espera"
       },
       {
         "imagem": "/fotos/consultorio.jpg",
@@ -25,10 +37,6 @@
       {
         "imagem": "/fotos/rececao.jpg",
         "descricao": "Receção"
-      },
-      {
-        "imagem": "/fotos/sala-espera.jpg",
-        "descricao": "Sala de espera"
       },
       {
         "imagem": "/fotos/corredor.jpg",

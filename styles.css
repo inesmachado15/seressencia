@@ -104,7 +104,7 @@ p { margin: 0 0 1em; }
 /* Faixa com padrão chinês (回纹) */
 .greca {
   height: 14px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M0 13h4V1h12v8H8V5h4' fill='none' stroke='%23a8292b' stroke-width='1.4'/%3E%3Cpath d='M16 13h12' fill='none' stroke='%23a8292b' stroke-width='1.4'/%3E%3C/svg%3E") repeat-x center;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M0 13h4V1h12v8H8V5h4' fill='none' stroke='%23b8893f' stroke-width='1.4'/%3E%3Cpath d='M16 13h12' fill='none' stroke='%23b8893f' stroke-width='1.4'/%3E%3C/svg%3E") repeat-x center;
   opacity: .55;
 }
 
@@ -537,3 +537,92 @@ p { margin: 0 0 1em; }
 /* Texto do topo das páginas numa só linha (no computador) */
 .topo-pagina .lead { max-width: none; white-space: nowrap; }
 @media (max-width: 860px) { .topo-pagina .lead { white-space: normal; } }
+
+/* ==========================================================
+   TONS CLAROS (pedido da Carla: o site estava muito escuro)
+   O vermelho fica só como cor de destaque.
+   ========================================================== */
+:root {
+  --papel: #fffaf3;
+  --pergaminho: #faf1e1;
+  --creme: #fffdf9;
+  --linha: #eee0c6;
+}
+/* barra do topo: clara com letras vermelhas */
+.barra-topo { background: var(--pergaminho); color: var(--vermelho); border-bottom: 1px solid var(--linha); }
+/* faixa da frase: rosa-cerejeira muito suave */
+.faixa-citacao { background: #fbece8; color: var(--vermelho-escuro); }
+.faixa-citacao cite { color: var(--dourado); }
+.faixa-citacao .chines-fundo { color: rgba(168, 41, 43, .06); }
+/* cartão de preço em destaque: claro, com contorno vermelho */
+.preco.destaque-preco { background: #fdf1ee; box-shadow: inset 0 0 0 1px rgba(168, 41, 43, .35); }
+.preco.destaque-preco small { color: var(--verde); }
+.preco.destaque-preco .valor { color: var(--vermelho); }
+.preco.destaque-preco p { color: var(--tinta-suave); }
+.preco.destaque-preco .moldura::before { --c: var(--vermelho); }
+/* rodapé claro */
+.rodape { background: var(--pergaminho); color: var(--tinta-suave); border-top: 1px solid var(--linha); }
+.rodape .greca { background-color: transparent; filter: none; opacity: .45; }
+.rodape .nome { color: var(--vermelho); }
+.rodape h4 { color: var(--tinta); }
+.rodape a:hover { color: var(--vermelho); }
+.rodape-legal { border-top: 1px solid var(--linha); }
+/* padrão das fotos em falta, mais claro */
+.foto-vazia, .terapeuta-foto .photo-label { background: repeating-linear-gradient(45deg, var(--pergaminho) 0 12px, #f3e5c9 12px 13px); }
+.nota-combina { max-width: 760px; margin: 0 auto 26px; padding: 14px 22px; text-align: center; background: var(--pergaminho); border-left: 3px solid var(--vermelho); color: var(--tinta); font-size: 1rem; }
+/* Segunda terapeuta: foto à direita */
+.terapeuta-grelha.invertida { grid-template-columns: 1fr 290px; }
+.terapeuta-grelha.invertida .terapeuta-foto { order: 2; }
+@media (max-width: 860px) {
+  .terapeuta-grelha.invertida { grid-template-columns: 1fr; }
+  .terapeuta-grelha.invertida .terapeuta-foto { order: 0; }
+}
+
+/* ==========================================================
+   PALETA DOURADO · PÉROLA · LARANJA
+   (pedido da Carla: como a placa da entrada e o "Essência" do logótipo)
+   O vermelho fica apenas no selo 健康.
+   ========================================================== */
+:root {
+  --papel: #fdfaf5;          /* pérola */
+  --pergaminho: #f8f0e4;     /* pérola quente */
+  --creme: #fffdf9;
+  --linha: #ecdfcb;
+  --vermelho: #c4742f;       /* laranja-bronze (destaques) */
+  --vermelho-escuro: #9c5622;
+  --dourado: #b8893f;
+  --dourado-claro: #e2c48a;
+  --laranja: #ec8a3f;        /* laranja do "Essência" */
+  --caramelo: #b98b5e;       /* cor da placa da entrada */
+}
+/* o selo continua vermelho, como no cartão */
+.selo { background: #b23a2e; box-shadow: inset 0 0 0 2px #b23a2e, inset 0 0 0 3.5px rgba(255,245,230,.55); }
+/* botão principal: dourado a laranja, como o logótipo */
+.btn-vermelho { background: linear-gradient(135deg, #c99543 0%, #e98a3d 100%); color: #fffaf2; box-shadow: inset 0 0 0 3px transparent, inset 0 0 0 1px rgba(255,250,242,.35); }
+.btn-vermelho:hover { background: linear-gradient(135deg, #b8843a 0%, #d97a30 100%); box-shadow: inset 0 0 0 1px rgba(255,250,242,.35); }
+.btn-linha { color: var(--vermelho-escuro); border-color: var(--dourado); }
+.btn-linha:hover { background: var(--dourado); border-color: var(--dourado); color: #fffaf2; }
+/* barra do topo e faixa da frase em pérola/pêssego */
+.barra-topo { background: var(--pergaminho); color: var(--vermelho-escuro); }
+.faixa-citacao { background: linear-gradient(135deg, #fbf1e4 0%, #f8e4cf 100%); color: var(--vermelho-escuro); }
+.faixa-citacao .chines-fundo { color: rgba(184, 137, 63, .09); }
+.faixa-citacao cite { color: var(--dourado); }
+.preco.destaque-preco { background: #fdf3e8; box-shadow: inset 0 0 0 1px rgba(196, 116, 47, .35); }
+.ramo { opacity: .85; }
+.aviso-bar { background: var(--caramelo); }
+
+/* ==========================================================
+   FUNDO DOURADO DO CARTÃO (cor medida no cartão: #fceecc)
+   ========================================================== */
+:root {
+  --papel: #fceecc;          /* pergaminho dourado do cartão */
+  --pergaminho: #f7e2b8;     /* tom das margens do cartão, para secções alternadas */
+  --creme: #fff6e2;          /* cartões e caixas */
+  --linha: #e9d0a0;
+}
+body { background: var(--papel); }
+.menu-barra { background: rgba(252, 238, 204, .96); }
+.faixa-citacao { background: linear-gradient(135deg, #f8e4bd 0%, #f3d6a4 100%); }
+.preco.destaque-preco { background: #fff1d6; }
+.foto-vazia, .terapeuta-foto .photo-label { background: repeating-linear-gradient(45deg, var(--pergaminho) 0 12px, #f0d6a6 12px 13px); }
+.nota-combina { background: var(--creme); }
