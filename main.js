@@ -169,6 +169,7 @@
       const fotos = g.children;
       if (!fotos.length) return;
       [...fotos].forEach((f) => (f.style.gridColumn = ''));
+      if (getComputedStyle(g).display !== 'grid') return; // galeria em colunas: não precisa de acerto
       const colunas = getComputedStyle(g).gridTemplateColumns.split(' ').length;
       const resto = (4 + fotos.length - 1) % colunas;
       if (fotos.length > 1 && resto) fotos[fotos.length - 1].style.gridColumn = 'span ' + (colunas - resto + 1);

@@ -867,3 +867,15 @@ h3 { color: var(--tinta); }
   .faixa-contacto::before { width: 200px; height: 138px; opacity: .35; }
 }
 @media (max-width: 860px) { .topo-pagina .bambu { display: none; } }
+
+/* ==========================================================
+   GALERIA SEM CORTES: cada foto mostra-se inteira (ao alto ou
+   deitada), em colunas, como um mural
+   ========================================================== */
+.gallery-grid { display: block; columns: 3; column-gap: 16px; }
+.gallery-grid .photo { break-inside: avoid; margin: 0 0 16px; padding: 6px; background: var(--creme);
+  border: 1px solid var(--linha); box-shadow: 0 6px 18px rgba(120, 80, 20, .08); overflow: hidden; }
+.gallery-grid .photo img { position: static; display: block; width: 100%; height: auto; }
+.gallery-grid .photo:hover img { transform: scale(1.03); }
+.gallery-grid .photo:nth-child(1) { grid-column: auto; grid-row: auto; }
+@media (max-width: 860px) { .gallery-grid { columns: 2; column-gap: 10px; } .gallery-grid .photo { margin-bottom: 10px; padding: 4px; } }
