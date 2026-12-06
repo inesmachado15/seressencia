@@ -879,3 +879,13 @@ h3 { color: var(--tinta); }
 .gallery-grid .photo:hover img { transform: scale(1.03); }
 .gallery-grid .photo:nth-child(1) { grid-column: auto; grid-row: auto; }
 @media (max-width: 860px) { .gallery-grid { columns: 2; column-gap: 10px; } .gallery-grid .photo { margin-bottom: 10px; padding: 4px; } }
+
+/* Textos das terapeutas */
+.frase-titulo { font-family: var(--titulo); font-size: 1.25rem; color: var(--rosa); margin: -4px 0 14px; }
+.destaque-anos { border-left: 3px solid var(--vermelho-cn); padding: 6px 0 6px 14px; color: var(--verde); }
+.destaque-anos strong { color: var(--vermelho-cn); font-family: var(--titulo); font-weight: 400; font-size: 1.15rem; display: block; }
+.citacao-terapeuta { margin: 18px 0 6px; padding: 16px 20px; background: var(--creme); border: 1px solid var(--linha);
+  font-family: var(--titulo); font-size: 1.1rem; line-height: 1.5; color: var(--verde); text-align: center; }
+/* Outras terapias (página Tratamentos) */
+.outras-terapias { margin-top: 46px; padding-top: 30px; border-top: 1px solid var(--linha); }
+.outras-terapias .tratamento .num { letter-spacing: .14em; text-transform: uppercase; font-size: .72rem; }
