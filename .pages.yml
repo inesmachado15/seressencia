@@ -15,14 +15,6 @@ content:
         label: Aviso no topo do site
         type: text
         description: "Ex.: Encerrado para férias de 1 a 15 de agosto. Deixe vazio para não mostrar nenhum aviso."
-      - name: precos
-        label: Preços (o site mostra «sob consulta»)
-        type: object
-        fields:
-          - name: pagamento
-            label: Formas de pagamento
-            type: string
-            description: "Ex.: numerário, MB WAY e multibanco. Se ficar vazio, não aparece no site."
       - name: horario
         label: Horário
         type: string
