@@ -16,21 +16,9 @@ content:
         type: text
         description: "Ex.: Encerrado para férias de 1 a 15 de agosto. Deixe vazio para não mostrar nenhum aviso."
       - name: precos
-        label: Preços
+        label: Preços (o site mostra «sob consulta»)
         type: object
         fields:
-          - name: primeira
-            label: Primeira consulta (€)
-            type: number
-            required: true
-          - name: seguintes
-            label: Consultas seguintes (€)
-            type: number
-            required: true
-          - name: domicilio
-            label: Ao domicílio
-            type: string
-            description: "Ex.: 60 € ou Sob consulta"
           - name: pagamento
             label: Formas de pagamento
             type: string

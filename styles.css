@@ -889,3 +889,15 @@ h3 { color: var(--tinta); }
 /* Outras terapias (página Tratamentos) */
 .outras-terapias { margin-top: 46px; padding-top: 30px; border-top: 1px solid var(--linha); }
 .outras-terapias .tratamento .num { letter-spacing: .14em; text-transform: uppercase; font-size: .72rem; }
+
+/* Preços sob consulta */
+.preco-consulta { max-width: 680px; margin: 0 auto; text-align: center; }
+.preco-consulta small { font-size: .9rem; }
+.preco-texto { font-size: 1.05rem; color: var(--tinta-suave); margin: 14px auto 22px; max-width: 520px; }
+.acoes-centro { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+
+/* Botão do WhatsApp com texto «Marcar consulta» */
+.wa-float { width: auto; height: 54px; padding: 0 20px 0 15px; border-radius: 30px; gap: 9px;
+  font-weight: 700; font-size: .9rem; letter-spacing: .02em; text-decoration: none; }
+.wa-float span { white-space: nowrap; }
+@media (max-width: 420px) { .wa-float { height: 50px; padding: 0 16px 0 12px; font-size: .85rem; right: 14px; bottom: 14px; } }
