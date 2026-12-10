@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Página não encontrada · Ser Essência</title>
-<link rel="icon" href="/favicon.svg" type="image/svg+xml" data-asset-href>
+<link rel="icon" href="/favicon.ico" data-asset-href>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Marcellus&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
 <style>
   *{box-sizing:border-box;margin:0}
@@ -45,7 +45,7 @@
     var base = location.pathname.indexOf('/seressencia/') === 0 ? '/seressencia/' : '/';
     if (base === '/') return;
     document.querySelectorAll('[data-home]').forEach(function (a) { a.href = base; });
-    var ic = document.querySelector('[data-asset-href]'); if (ic) ic.href = base + 'favicon.svg';
+    var ic = document.querySelector('[data-asset-href]'); if (ic) ic.href = base + 'favicon.ico';
   })();
 </script>
 </body>
