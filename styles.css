@@ -901,3 +901,6 @@ h3 { color: var(--tinta); }
   font-weight: 700; font-size: .9rem; letter-spacing: .02em; text-decoration: none; }
 .wa-float span { white-space: nowrap; }
 @media (max-width: 420px) { .wa-float { height: 50px; padding: 0 16px 0 12px; font-size: .85rem; right: 14px; bottom: 14px; } }
+
+/* Tratamentos com mais de um parágrafo (Nutrição, Sacro-craniana) */
+.tratamento p + p { margin-top: 10px; }
